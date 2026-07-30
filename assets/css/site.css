@@ -233,7 +233,7 @@ body.locked {
   display: grid;
   align-items: center;
   min-height: calc(100svh - var(--topbar));
-  padding-block: var(--space-7) var(--space-6);
+  padding-bottom: var(--space-6);
 }
 
 @media (min-width: 900px) {
@@ -247,7 +247,7 @@ body.locked {
 .open-spread__text {
   position: relative;
   z-index: 2;
-  padding-inline: var(--gutter);
+  padding: var(--space-5) var(--gutter) 0;
   max-width: 1560px;
   margin-inline: auto;
   width: 100%;
@@ -255,8 +255,7 @@ body.locked {
 
 @media (min-width: 900px) {
   .open-spread__text {
-    padding-left: var(--gutter);
-    padding-right: 0;
+    padding: 0 0 0 var(--gutter);
     margin: 0;
   }
 }
@@ -795,13 +794,13 @@ body.locked {
   width: clamp(180px, 20vw, 260px);
 }
 
+/* used where a project has no photograph yet */
 .tile-name {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: var(--space-3);
-  background: var(--paper);
-  border: 1px solid var(--line);
+  padding: var(--space-4) var(--space-3);
+  background: linear-gradient(168deg, #eae4da 0%, #d6cdc0 100%);
   color: var(--ink);
 }
 
@@ -1267,10 +1266,7 @@ body.locked {
 }
 
 .channel {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: baseline;
-  gap: var(--space-3);
+  display: block;
   padding: var(--space-4) 0;
   border-bottom: 1px solid var(--line);
   transition: padding-left 0.5s var(--ease);
@@ -1285,16 +1281,20 @@ body.locked {
 }
 
 .channel__name {
+  display: block;
   font-family: var(--font-display);
   font-weight: 300;
   font-size: var(--t-md);
+  line-height: 1.05;
   letter-spacing: -0.02em;
 }
 
 .channel__val {
+  display: block;
+  margin-top: var(--space-1);
   font-family: var(--font-mono);
   font-size: var(--t-meta);
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   color: var(--ink-soft);
 }
 

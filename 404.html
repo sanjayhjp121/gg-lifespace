@@ -3,50 +3,70 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Page not found — GG Lifespace</title>
+    <title>Not found — GG Lifespace</title>
     <meta name="robots" content="noindex" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/site.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body data-page="home">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header is-scrolled">
-      <div class="container site-header__inner">
-        <a class="site-header__brand" href="index.html">
-          <span class="site-header__wordmark">GG Lifespace</span>
-          <span class="site-header__tag">Est. 2020 — Five Years</span>
-        </a>
-        <nav class="site-header__nav" aria-label="Primary">
-          <a href="about.html">About</a>
-          <a href="founder.html">Founder</a>
-          <a href="services.html">Services</a>
-          <a href="projects.html">Projects</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-          <span class="menu-toggle__bar"></span>
-          <span class="menu-toggle__bar"></span>
-          <span class="menu-toggle__bar"></span>
-        </button>
+
+    <aside class="rail">
+      <a class="rail__brand" href="index.html" aria-label="GG Lifespace — home">
+        <span class="rail__mark">GG Lifespace</span>
+        <span class="rail__est">Est. 2020</span>
+      </a>
+      <nav class="rail__nav" aria-label="Primary">
+        <a class="rail__link" data-nav="home" href="index.html"><i>01</i> Home</a>
+        <a class="rail__link" data-nav="about" href="about.html"><i>02</i> About</a>
+        <a class="rail__link" data-nav="founder" href="founder.html"><i>03</i> Founder</a>
+        <a class="rail__link" data-nav="services" href="services.html"><i>04</i> Services</a>
+        <a class="rail__link" data-nav="projects" href="projects.html"><i>05</i> Projects</a>
+        <a class="rail__link" data-nav="contact" href="contact.html"><i>06</i> Contact</a>
+      </nav>
+      <div class="rail__foot">
+        <a href="https://instagram.com/gglifespace" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/919876543210">WhatsApp</a>
       </div>
-    </header>
-    <nav id="mobile-nav" class="nav-overlay" aria-label="Mobile">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="founder.html">Founder</a>
-      <a href="services.html">Services</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+    </aside>
+
+    <div class="topbar">
+      <a class="topbar__mark" href="index.html">GG Lifespace</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="panel" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="panel" id="panel" aria-label="Menu">
+      <a href="index.html"><i>01</i> Home</a>
+      <a href="about.html"><i>02</i> About</a>
+      <a href="founder.html"><i>03</i> Founder</a>
+      <a href="services.html"><i>04</i> Services</a>
+      <a href="projects.html"><i>05</i> Projects</a>
+      <a href="contact.html"><i>06</i> Contact</a>
     </nav>
-    <main id="main" class="not-found">
-      <p class="eyebrow">404</p>
-      <h1 class="display">This room isn’t built yet.</h1>
-      <p class="lead">The page you’re looking for may have moved or doesn’t exist.</p>
-      <p style="margin-top: 2rem">
-        <a class="btn-primary" href="index.html">Return home</a>
-      </p>
-    </main>
+
+    <div class="shell">
+      <main id="main" class="nf">
+        <div class="wrap grid12">
+          <p class="meta g-s2 g-o1">404</p>
+          <div class="g-s8 g-o4">
+            <h1 class="display" style="font-size: var(--t-xl)">This room isn’t built <em>yet</em>.</h1>
+            <p class="lead" style="margin-top: var(--space-4); max-width: 34ch">
+              The page you were looking for has moved, or never existed.
+            </p>
+            <p style="margin-top: var(--space-5)">
+              <a class="arrow-link" href="index.html">Return home <i>&#8594;</i></a>
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+
     <script src="assets/js/site.js" defer></script>
   </body>
 </html>
