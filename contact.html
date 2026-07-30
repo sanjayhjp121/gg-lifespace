@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — GG Lifespace</title>
+    <meta name="description" content="Contact GG Lifespace by form, WhatsApp, email, or Instagram. Begin your interior architecture project." />
+    <meta property="og:title" content="Contact — GG Lifespace" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header is-scrolled">
+      <div class="container site-header__inner">
+        <a class="site-header__brand" href="index.html">
+          <span class="site-header__wordmark">GG Lifespace</span>
+          <span class="site-header__tag">Est. 2020 — Five Years</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="about.html">About</a>
+          <a href="founder.html">Founder</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </header>
+    <nav id="mobile-nav" class="nav-overlay" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="founder.html">Founder</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <p class="nav-overlay__meta">Interior architecture &amp; design</p>
+    </nav>
+
+    <main id="main">
+      <header class="page-header">
+        <div class="container reveal">
+          <p class="eyebrow">Contact</p>
+          <h1 class="display page-header__title">Start a conversation</h1>
+          <p class="lead page-header__dek">Form, WhatsApp, email, or Instagram—we reply within two business days.</p>
+        </div>
+      </header>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container contact-grid reveal">
+          <div>
+            <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
+              <div class="form-row form-row--2">
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" required autocomplete="name" />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="form-field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" />
+                </div>
+                <div class="form-field">
+                  <label for="project-type">Project type</label>
+                  <select id="project-type" name="project_type">
+                    <option value="">Select…</option>
+                    <option value="residential">Residential / Villa</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="restoration">Restoration</option>
+                    <option value="consultation">Consultation only</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="form-field">
+                  <label for="location">Location</label>
+                  <input id="location" name="location" type="text" />
+                </div>
+                <div class="form-field">
+                  <label for="timeline">Timeline</label>
+                  <input id="timeline" name="timeline" type="text" placeholder="e.g. Start in 3 months" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="budget">Budget range (optional)</label>
+                <input id="budget" name="budget" type="text" />
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+              <button class="btn-primary" type="submit">Send message</button>
+            </form>
+            <div class="form-success" role="status" aria-live="polite">
+              <p class="display" style="font-size: var(--text-xl); margin-bottom: 0.5rem">Thank you</p>
+              <p class="text-soft">Your message has been sent. We will be in touch shortly.</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow">Direct</p>
+            <a class="contact-channel" href="https://wa.me/919000000000?text=Hello%20GG%20Lifespace%2C%20I%27d%20like%20to%20discuss%20a%20project." rel="noopener noreferrer">
+              <span>WhatsApp</span>
+              +91 90000 00000
+            </a>
+            <a class="contact-channel" href="mailto:hello@gglifespace.com">
+              <span>Email</span>
+              hello@gglifespace.com
+            </a>
+            <a class="contact-channel" href="https://instagram.com/" rel="noopener noreferrer">
+              <span>Instagram</span>
+              @gglifespace
+            </a>
+
+            <p class="eyebrow" style="margin-top: 2rem">Studio</p>
+            <p class="text-soft"><!-- TODO: Address -->City, State, India</p>
+            <p class="text-soft" style="margin-top: 0.5rem">Mon–Fri · 10:00–18:00 IST</p>
+
+            <p class="eyebrow" style="margin-top: 2rem">What to expect</p>
+            <ol class="expect-steps">
+              <li>
+                <span class="expect-steps__num">1</span>
+                <span class="text-soft">We acknowledge your enquiry and suggest a call or site visit if needed.</span>
+              </li>
+              <li>
+                <span class="expect-steps__num">2</span>
+                <span class="text-soft">You receive a scope outline and fee proposal aligned to your project type.</span>
+              </li>
+              <li>
+                <span class="expect-steps__num">3</span>
+                <span class="text-soft">On agreement, we schedule concept work and share a clear timeline.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <span class="site-header__wordmark">GG Lifespace</span>
+            <p>Interior architecture and design practice. Celebrating five years—and looking forward.</p>
+          </div>
+          <div class="site-footer__col">
+            <h3>Explore</h3>
+            <a href="about.html">About GG Lifespace</a>
+            <a href="founder.html">Founder</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+          </div>
+          <div class="site-footer__col">
+            <h3>Connect</h3>
+            <a href="contact.html">Contact form</a>
+            <a href="https://wa.me/919000000000?text=Hello%20GG%20Lifespace%2C%20I%27d%20like%20to%20discuss%20a%20project." rel="noopener noreferrer">WhatsApp</a>
+            <a href="mailto:hello@gglifespace.com">hello@gglifespace.com</a>
+            <a href="https://instagram.com/" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© <span id="year"></span> GG Lifespace</span>
+          <div class="site-footer__social">
+            <a href="https://instagram.com/" rel="noopener noreferrer">Instagram</a>
+            <a href="mailto:hello@gglifespace.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>
